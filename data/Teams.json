@@ -4,73 +4,109 @@
       "id": 1,
       "name": "Mulhouse",
       "surname": "Scorpions",
-      "nationality": "France"
+      "nationality": "France",
+      "logo": "logos/mulhouse.png",
+      "town": "Mulhouse",
+      "region": "Haut-Rhin"
     },
     {
       "id": 2,
       "name": "Basel",
       "surname": "EHC Basel",
-      "nationality": "Switzerland"
+      "nationality": "Switzerland",
+      "logo": "logos/basel.png",
+      "town": "Basel",
+      "region": "Basel-Stadt"
     },
     {
       "id": 3,
       "name": "Strasbourg 1",
       "surname": "Etoile Noire Strasbourg 1",
-      "nationality": "France"
+      "nationality": "France",
+      "logo": "logos/strasbourg1.png",
+      "town": "Strasbourg",
+      "region": "Bas-Rhin"
     },
     {
       "id": 4,
       "name": "Bäretswil",
       "surname": "Grizzlys",
-      "nationality": "Switzerland"
+      "nationality": "Switzerland",
+      "logo": "logos/baretswil.png",
+      "town": "Bäretswil",
+      "region": "Zurich"
     },
     {
       "id": 5,
       "name": "Mannheim",
       "surname": "Mad Dogs Mannheim",
-      "nationality": "Germany"
+      "nationality": "Germany",
+      "logo": "logos/mannheim.png",
+      "town": "Mannheim",
+      "region": "Baden-Württemberg"
     },
     {
       "id": 6,
       "name": "Évry-Viry",
       "surname": "EVH 91",
-      "nationality": "France"
+      "nationality": "France",
+      "logo": "logos/evry-viry.png",
+      "town": "Évry-Courcouronnes",
+      "region": "Essonne"
     },
     {
       "id": 7,
       "name": "Strasbourg 2",
       "surname": "Etoile Noire Strasbourg 2",
-      "nationality": "France"
+      "nationality": "France",
+      "logo": "logos/strasbourg2.png",
+      "town": "Strasbourg",
+      "region": "Bas-Rhin"
     },
     {
       "id": 8,
       "name": "Avignon",
       "surname": "Castors",
-      "nationality": "France"
+      "nationality": "France",
+      "logo": "logos/avignon.png",
+      "town": "Avignon",
+      "region": "Vaucluse"
     },
     {
       "id": 9,
       "name": "JOKER",
       "surname": "JOKER",
-      "nationality": "UE"
+      "nationality": "UE",
+      "logo": "logos/joker.png",
+      "town": "N/A",
+      "region": "N/A"
     },
     {
       "id": 10,
       "name": "La Chaux de Fond",
       "surname": "HCC Academy",
-      "nationality": "Switzerland"
+      "nationality": "Switzerland",
+      "logo": "logos/la-chaux-de-fond.png",
+      "town": "La Chaux-de-Fonds",
+      "region": "Neuchâtel"
     },
     {
       "id": 11,
       "name": "Meyrin",
       "surname": "Les patineurs de Meyrin",
-      "nationality": "Switzerland"
+      "nationality": "Switzerland",
+      "logo": "logos/meyrin.png",
+      "town": "Meyrin",
+      "region": "Genève"
     },
     {
       "id": 12,
       "name": "Courbevoie",
       "surname": "Les Coqs",
-      "nationality": "France"
+      "nationality": "France",
+      "logo": "logos/courbevoie.png",
+      "town": "Courbevoie",
+      "region": "Hauts-de-Seine"
     }
   ]
 }

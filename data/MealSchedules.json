@@ -1,0 +1,46 @@
+{
+  "mealSchedules": [
+    {
+      "day": "Samedi",
+      "timeSlots": [
+        {
+          "time": "11h15-11h45",
+          "teams": [1, 2, 3]
+        },
+        {
+          "time": "11h45-12h15",
+          "teams": [4, 5, 6]
+        },
+        {
+          "time": "12h15-12h45",
+          "teams": [7, 8, 9]
+        },
+        {
+          "time": "12h45-13h15",
+          "teams": [10, 11, 12]
+        }
+      ]
+    },
+    {
+      "day": "Dimanche",
+      "timeSlots": [
+        {
+          "time": "11h15-11h45",
+          "teams": ["Br2", "Br4", "Ar4"]
+        },
+        {
+          "time": "11h45-12h15",
+          "teams": ["Or1", "Or3", "Ar3"]
+        },
+        {
+          "time": "12h15-12h45",
+          "teams": ["Br1", "Br3", "Or4"]
+        },
+        {
+          "time": "12h45-13h15",
+          "teams": ["Ar1", "Ar2", "Or2"]
+        }
+      ]
+    }
+  ]
+}
