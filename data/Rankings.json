@@ -1,0 +1,373 @@
+{
+  "teamsRankings": [
+    {
+      "position": 1,
+      "teamId": 1,
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "lost": 0,
+      "drawn": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0
+    },
+    {
+      "position": 2,
+      "teamId": 2,
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "lost": 0,
+      "drawn": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0
+    },
+    {
+      "position": 3,
+      "teamId": 3,
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "lost": 0,
+      "drawn": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0
+    },
+    {
+      "position": 4,
+      "teamId": 4,
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "lost": 0,
+      "drawn": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0
+    },
+    {
+      "position": 5,
+      "teamId": 5,
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "lost": 0,
+      "drawn": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0
+    },
+    {
+      "position": 6,
+      "teamId": 6,
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "lost": 0,
+      "drawn": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0
+    },
+    {
+      "position": 7,
+      "teamId": 7,
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "lost": 0,
+      "drawn": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0
+    },
+    {
+      "position": 8,
+      "teamId": 8,
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "lost": 0,
+      "drawn": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0
+    },
+    {
+      "position": 9,
+      "teamId": 9,
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "lost": 0,
+      "drawn": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0
+    },
+    {
+      "position": 10,
+      "teamId": 10,
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "lost": 0,
+      "drawn": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0
+    },
+    {
+      "position": 11,
+      "teamId": 11,
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "lost": 0,
+      "drawn": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0
+    },
+    {
+      "position": 12,
+      "teamId": 12,
+      "points": 0,
+      "played": 0,
+      "won": 0,
+      "lost": 0,
+      "drawn": 0,
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDifference": 0
+    }
+  ],
+  "groups": {
+    "gold": [
+      {
+        "position": 1,
+        "teamId": null,
+        "points": 0,
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "drawn": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "goalDifference": 0
+      },
+      {
+        "position": 2,
+        "teamId": null,
+        "points": 0,
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "drawn": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "goalDifference": 0
+      },
+      {
+        "position": 3,
+        "teamId": null,
+        "points": 0,
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "drawn": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "goalDifference": 0
+      },
+      {
+        "position": 4,
+        "teamId": null,
+        "points": 0,
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "drawn": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "goalDifference": 0
+      }
+    ],
+    "silver": [
+      {
+        "position": 1,
+        "teamId": null,
+        "points": 0,
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "drawn": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "goalDifference": 0
+      },
+      {
+        "position": 2,
+        "teamId": null,
+        "points": 0,
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "drawn": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "goalDifference": 0
+      },
+      {
+        "position": 3,
+        "teamId": null,
+        "points": 0,
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "drawn": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "goalDifference": 0
+      },
+      {
+        "position": 4,
+        "teamId": null,
+        "points": 0,
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "drawn": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "goalDifference": 0
+      }
+    ],
+    "bronze": [
+      {
+        "position": 1,
+        "teamId": null,
+        "points": 0,
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "drawn": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "goalDifference": 0
+      },
+      {
+        "position": 2,
+        "teamId": null,
+        "points": 0,
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "drawn": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "goalDifference": 0
+      },
+      {
+        "position": 3,
+        "teamId": null,
+        "points": 0,
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "drawn": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "goalDifference": 0
+      },
+      {
+        "position": 4,
+        "teamId": null,
+        "points": 0,
+        "played": 0,
+        "won": 0,
+        "lost": 0,
+        "drawn": 0,
+        "goalsFor": 0,
+        "goalsAgainst": 0,
+        "goalDifference": 0
+      }
+    ]
+  },
+  "topScorer": [
+    { "playerId": 1, "goals": 0 },
+    { "playerId": 2, "goals": 0 },
+    { "playerId": 3, "goals": 0 },
+    { "playerId": 4, "goals": 0 },
+    { "playerId": 5, "goals": 0 },
+    { "playerId": 6, "goals": 0 },
+    { "playerId": 7, "goals": 0 },
+    { "playerId": 8, "goals": 0 },
+    { "playerId": 9, "goals": 0 },
+    { "playerId": 10, "goals": 0 }
+  ],
+  "topAssist": [
+    { "playerId": 1, "assists": 0 },
+    { "playerId": 2, "assists": 0 },
+    { "playerId": 3, "assists": 0 },
+    { "playerId": 4, "assists": 0 },
+    { "playerId": 5, "assists": 0 },
+    { "playerId": 6, "assists": 0 },
+    { "playerId": 7, "assists": 0 },
+    { "playerId": 8, "assists": 0 },
+    { "playerId": 9, "assists": 0 },
+    { "playerId": 10, "assists": 0 }
+  ],
+  "topPoints": [
+    { "playerId": 1, "points": 0 },
+    { "playerId": 2, "points": 0 },
+    { "playerId": 3, "points": 0 },
+    { "playerId": 4, "points": 0 },
+    { "playerId": 5, "points": 0 },
+    { "playerId": 6, "points": 0 },
+    { "playerId": 7, "points": 0 },
+    { "playerId": 8, "points": 0 },
+    { "playerId": 9, "points": 0 },
+    { "playerId": 10, "points": 0 }
+  ],
+  "topGoalie": [
+    {
+      "playerId": 1,
+      "goalsAgainst": 0,
+      "savesPercentage": 0,
+      "shootsAgainst": 0,
+      "shutouts": 0
+    },
+    {
+      "playerId": 2,
+      "goalsAgainst": 0,
+      "savesPercentage": 0,
+      "shootsAgainst": 0,
+      "shutouts": 0
+    },
+    {
+      "playerId": 3,
+      "goalsAgainst": 0,
+      "savesPercentage": 0,
+      "shootsAgainst": 0,
+      "shutouts": 0
+    },
+    {
+      "playerId": 4,
+      "goalsAgainst": 0,
+      "savesPercentage": 0,
+      "shootsAgainst": 0,
+      "shutouts": 0
+    },
+    {
+      "playerId": 5,
+      "goalsAgainst": 0,
+      "savesPercentage": 0,
+      "shootsAgainst": 0,
+      "shutouts": 0
+    }
+  ]
+}

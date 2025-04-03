@@ -1,0 +1,76 @@
+{
+  "teams": [
+    {
+      "id": 1,
+      "name": "Mulhouse",
+      "surname": "Scorpions",
+      "nationality": "France"
+    },
+    {
+      "id": 2,
+      "name": "Basel",
+      "surname": "EHC Basel",
+      "nationality": "Switzerland"
+    },
+    {
+      "id": 3,
+      "name": "Strasbourg 1",
+      "surname": "Etoile Noire Strasbourg 1",
+      "nationality": "France"
+    },
+    {
+      "id": 4,
+      "name": "Bäretswil",
+      "surname": "Grizzlys",
+      "nationality": "Switzerland"
+    },
+    {
+      "id": 5,
+      "name": "Mannheim",
+      "surname": "Mad Dogs Mannheim",
+      "nationality": "Germany"
+    },
+    {
+      "id": 6,
+      "name": "Évry-Viry",
+      "surname": "EVH 91",
+      "nationality": "France"
+    },
+    {
+      "id": 7,
+      "name": "Strasbourg 2",
+      "surname": "Etoile Noire Strasbourg 2",
+      "nationality": "France"
+    },
+    {
+      "id": 8,
+      "name": "Avignon",
+      "surname": "Castors",
+      "nationality": "France"
+    },
+    {
+      "id": 9,
+      "name": "JOKER",
+      "surname": "JOKER",
+      "nationality": "UE"
+    },
+    {
+      "id": 10,
+      "name": "La Chaux de Fond",
+      "surname": "HCC Academy",
+      "nationality": "Switzerland"
+    },
+    {
+      "id": 11,
+      "name": "Meyrin",
+      "surname": "Les patineurs de Meyrin",
+      "nationality": "Switzerland"
+    },
+    {
+      "id": 12,
+      "name": "Courbevoie",
+      "surname": "Les Coqs",
+      "nationality": "France"
+    }
+  ]
+}
