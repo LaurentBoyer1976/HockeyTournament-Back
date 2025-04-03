@@ -5,7 +5,7 @@
       "name": "Mulhouse",
       "surname": "Scorpions",
       "nationality": "France",
-      "logo": "logos/mulhouse.png",
+      "logo": "HockeyTournament-Back/assets/teamsLogos/mulhouse.png",
       "town": "Mulhouse",
       "region": "Haut-Rhin"
     },
@@ -14,7 +14,7 @@
       "name": "Basel",
       "surname": "EHC Basel",
       "nationality": "Switzerland",
-      "logo": "logos/basel.png",
+      "logo": "HockeyTournament-Back/assets/teamsLogos/basel.png",
       "town": "Basel",
       "region": "Basel-Stadt"
     },
@@ -23,7 +23,7 @@
       "name": "Strasbourg 1",
       "surname": "Etoile Noire Strasbourg 1",
       "nationality": "France",
-      "logo": "logos/strasbourg1.png",
+      "logo": "HockeyTournament-Back/assets/teamsLogos/strasbourg1.png",
       "town": "Strasbourg",
       "region": "Bas-Rhin"
     },
@@ -32,7 +32,7 @@
       "name": "Bäretswil",
       "surname": "Grizzlys",
       "nationality": "Switzerland",
-      "logo": "logos/baretswil.png",
+      "logo": "HockeyTournament-Back/assets/teamsLogos/baretswil.png",
       "town": "Bäretswil",
       "region": "Zurich"
     },
@@ -41,7 +41,7 @@
       "name": "Mannheim",
       "surname": "Mad Dogs Mannheim",
       "nationality": "Germany",
-      "logo": "logos/mannheim.png",
+      "logo": "HockeyTournament-Back/assets/teamsLogos/mannheim.png",
       "town": "Mannheim",
       "region": "Baden-Württemberg"
     },
@@ -50,7 +50,7 @@
       "name": "Évry-Viry",
       "surname": "EVH 91",
       "nationality": "France",
-      "logo": "logos/evry-viry.png",
+      "logo": "HockeyTournament-Back/assets/teamsLogos/evry-viry.png",
       "town": "Évry-Courcouronnes",
       "region": "Essonne"
     },
@@ -59,7 +59,7 @@
       "name": "Strasbourg 2",
       "surname": "Etoile Noire Strasbourg 2",
       "nationality": "France",
-      "logo": "logos/strasbourg2.png",
+      "logo": "HockeyTournament-Back/assets/teamsLogos/strasbourg1.png",
       "town": "Strasbourg",
       "region": "Bas-Rhin"
     },
@@ -68,7 +68,7 @@
       "name": "Avignon",
       "surname": "Castors",
       "nationality": "France",
-      "logo": "logos/avignon.png",
+      "logo": "HockeyTournament-Back/assets/teamsLogos/avignon.png",
       "town": "Avignon",
       "region": "Vaucluse"
     },
@@ -77,16 +77,16 @@
       "name": "JOKER",
       "surname": "JOKER",
       "nationality": "UE",
-      "logo": "logos/joker.png",
+      "logo": "HockeyTournament-Back/assets/teamsLogos/joker.png",
       "town": "N/A",
       "region": "N/A"
     },
     {
       "id": 10,
       "name": "La Chaux de Fond",
-      "surname": "HCC Academy",
+      "surname": "Hornets",
       "nationality": "Switzerland",
-      "logo": "logos/la-chaux-de-fond.png",
+      "logo": "HockeyTournament-Back/assets/teamsLogos/la-chaux-de-fond.png",
       "town": "La Chaux-de-Fonds",
       "region": "Neuchâtel"
     },
@@ -95,7 +95,7 @@
       "name": "Meyrin",
       "surname": "Les patineurs de Meyrin",
       "nationality": "Switzerland",
-      "logo": "logos/meyrin.png",
+      "logo": "HockeyTournament-Back/assets/teamsLogos/meyrin.png",
       "town": "Meyrin",
       "region": "Genève"
     },
@@ -104,7 +104,7 @@
       "name": "Courbevoie",
       "surname": "Les Coqs",
       "nationality": "France",
-      "logo": "logos/courbevoie.png",
+      "logo": "HockeyTournament-Back/assets/teamsLogos/courbevoie.png",
       "town": "Courbevoie",
       "region": "Hauts-de-Seine"
     }
