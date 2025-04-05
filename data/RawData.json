@@ -1,0 +1,2182 @@
+{
+  "Mulhouse": {
+    "players": [
+      {
+        "year": "18-20/04/2025",
+        "name": "Strasbourg",
+        "jerseyNumber": null,
+        "position": "F",
+        "captain": "excel."
+      },
+      {
+        "year": "Equipe de : Mulhouse",
+        "name": "Equipe de : Mulhouse",
+        "jerseyNumber": "Equipe de : Mulhouse",
+        "position": "Equipe de : Mulhouse",
+        "captain": "Equipe de : Mulhouse"
+      },
+      {
+        "year": "Année",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": "N°",
+        "captain": "Pos."
+      },
+      {
+        "year": 2014,
+        "name": "CULLMANN Adrien",
+        "jerseyNumber": "CULLMANN Adrien",
+        "position": 1,
+        "captain": "G"
+      },
+      {
+        "year": 2016,
+        "name": "POMMIER Jules",
+        "jerseyNumber": "POMMIER Jules",
+        "position": 3,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "VITTET Lola",
+        "jerseyNumber": "VITTET Lola",
+        "position": 4,
+        "captain": ""
+      },
+      {
+        "year": 2015,
+        "name": "FAHDI Nahil",
+        "jerseyNumber": "FAHDI Nahil",
+        "position": 7,
+        "captain": ""
+      },
+      {
+        "year": 2016,
+        "name": "DELPLANQUE Suzon",
+        "jerseyNumber": "DELPLANQUE Suzon",
+        "position": 8,
+        "captain": ""
+      },
+      {
+        "year": 2015,
+        "name": "MEZZELANI Maoro",
+        "jerseyNumber": "MEZZELANI Maoro",
+        "position": 12,
+        "captain": ""
+      },
+      {
+        "year": 2015,
+        "name": "FALCH Noah",
+        "jerseyNumber": "FALCH Noah",
+        "position": 15,
+        "captain": ""
+      },
+      {
+        "year": 2015,
+        "name": "PERNOT Félix",
+        "jerseyNumber": "PERNOT Félix",
+        "position": 16,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "ROTHLINGSHOFER Liam",
+        "jerseyNumber": "ROTHLINGSHOFER Liam",
+        "position": 17,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "GAUGLIN Logan",
+        "jerseyNumber": "GAUGLIN Logan",
+        "position": 18,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "ZANNA-SEVERIGO Lyam",
+        "jerseyNumber": "ZANNA-SEVERIGO Lyam",
+        "position": 20,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "GONIN Sacha ",
+        "jerseyNumber": "GONIN Sacha ",
+        "position": 21,
+        "captain": ""
+      },
+      {
+        "year": 2015,
+        "name": "GIAVITTO Baptiste",
+        "jerseyNumber": "GIAVITTO Baptiste",
+        "position": 23,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "CHAGNOT Loris",
+        "jerseyNumber": "CHAGNOT Loris",
+        "position": 25,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "COMERT Evan-Ali",
+        "jerseyNumber": "COMERT Evan-Ali",
+        "position": 26,
+        "captain": ""
+      },
+      {
+        "year": "N°licence",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 228002,
+        "name": "SONNET Joachim",
+        "jerseyNumber": "SONNET Joachim",
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "Officiels d'équipe :",
+        "name": "Officiels d'équipe :",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "N°licence",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": "Fonction",
+        "captain": "Fonction"
+      },
+      {
+        "year": 292871,
+        "name": "GONIN Sophie",
+        "jerseyNumber": "GONIN Sophie",
+        "position": "Dirigeant",
+        "captain": "Dirigeant"
+      },
+      {
+        "year": 227596,
+        "name": "GAUGLIN Damien",
+        "jerseyNumber": "GAUGLIN Damien",
+        "position": "Dirigeant",
+        "captain": "Dirigeant"
+      },
+      {
+        "year": 295849,
+        "name": "FREY Carole",
+        "jerseyNumber": "FREY Carole",
+        "position": "Dirigeant",
+        "captain": "Dirigeant"
+      },
+      {
+        "year": "Mode d'emploi",
+        "name": "Mode d'emploi",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "Année",
+        "name": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "jerseyNumber": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "position": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "captain": "Mettre les deux derniers chiffres de l'année de naissance du joueur"
+      },
+      {
+        "year": "N°",
+        "name": "Numéro de maillot dans l'ordre croissant",
+        "jerseyNumber": "Numéro de maillot dans l'ordre croissant",
+        "position": "Numéro de maillot dans l'ordre croissant",
+        "captain": "Numéro de maillot dans l'ordre croissant"
+      },
+      {
+        "year": "Pos.",
+        "name": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "jerseyNumber": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "position": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "captain": "Position sur la glace : G = gardien, D = défenseur, A = avant"
+      },
+      {
+        "year": "C.A.",
+        "name": "C = capitaine, A = assistant capitaine",
+        "jerseyNumber": "C = capitaine, A = assistant capitaine",
+        "position": "C = capitaine, A = assistant capitaine",
+        "captain": "C = capitaine, A = assistant capitaine"
+      },
+      {
+        "year": "Lignes",
+        "name": "Numéro du joueur sur la ligne où il évolue",
+        "jerseyNumber": "Numéro du joueur sur la ligne où il évolue",
+        "position": "Numéro du joueur sur la ligne où il évolue",
+        "captain": "Numéro du joueur sur la ligne où il évolue"
+      },
+      {
+        "year": "Fonction",
+        "name": "Facultative",
+        "jerseyNumber": "Facultative",
+        "position": "Facultative",
+        "captain": "Facultative"
+      },
+      {
+        "year": "A remettre 60 minutes (90' L.M., D1) avant l'heure du match au secrétaire de match avec les licences.",
+        "name": "A remettre 60 minutes (90' L.M., D1) avant l'heure du match au secrétaire de match avec les licences.",
+        "jerseyNumber": "A remettre 60 minutes (90' L.M., D1) avant l'heure du match au secrétaire de match avec les licences.",
+        "position": "A remettre 60 minutes (90' L.M., D1) avant l'heure du match au secrétaire de match avec les licences.",
+        "captain": "A remettre 60 minutes (90' L.M., D1) avant l'heure du match au secrétaire de match avec les licences."
+      },
+      {
+        "year": "Les rencontres sont à suivre en direct sur internet :         www.hockeyfrance.com",
+        "name": "Les rencontres sont à suivre en direct sur internet :         www.hockeyfrance.com",
+        "jerseyNumber": "Les rencontres sont à suivre en direct sur internet :         www.hockeyfrance.com",
+        "position": "Les rencontres sont à suivre en direct sur internet :         www.hockeyfrance.com",
+        "captain": "Les rencontres sont à suivre en direct sur internet :         www.hockeyfrance.com"
+      },
+      {
+        "year": "FFHG 33 avenue de la plaine des sports - 95800 CERGY -",
+        "name": "FFHG 33 avenue de la plaine des sports - 95800 CERGY -",
+        "jerseyNumber": "FFHG 33 avenue de la plaine des sports - 95800 CERGY -",
+        "position": "FFHG 33 avenue de la plaine des sports - 95800 CERGY -",
+        "captain": "FFHG 33 avenue de la plaine des sports - 95800 CERGY -"
+      }
+    ],
+    "coaches": [
+      {
+        "license": "N°licence",
+        "name": "Nom et Prénom"
+      }
+    ],
+    "managers": [
+      {
+        "license": "N°licence",
+        "name": "Nom et Prénom",
+        "role": "Nom et Prénom"
+      },
+      {
+        "license": 292871,
+        "name": "GONIN Sophie",
+        "role": "GONIN Sophie"
+      },
+      {
+        "license": 227596,
+        "name": "GAUGLIN Damien",
+        "role": "GAUGLIN Damien"
+      },
+      {
+        "license": 295849,
+        "name": "FREY Carole",
+        "role": "FREY Carole"
+      }
+    ]
+  },
+  "Mannheim": {
+    "players": [],
+    "coaches": [],
+    "managers": []
+  },
+  "Meyrin": {
+    "players": [
+      {
+        "year": "Equipe de : Meyrin",
+        "name": "Equipe de : Meyrin",
+        "jerseyNumber": "Equipe de : Meyrin",
+        "position": "Equipe de : Meyrin",
+        "captain": "Equipe de : Meyrin"
+      },
+      {
+        "year": "Année",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": "N°",
+        "captain": "Pos."
+      },
+      {
+        "year": 15,
+        "name": "REYMOND JOUBIN",
+        "jerseyNumber": "Mathys",
+        "position": 2,
+        "captain": "D"
+      },
+      {
+        "year": 16,
+        "name": "LEBON",
+        "jerseyNumber": "Lucas",
+        "position": 8,
+        "captain": "A"
+      },
+      {
+        "year": 15,
+        "name": "HOANG PHAM",
+        "jerseyNumber": "Thu Giang",
+        "position": 10,
+        "captain": "A"
+      },
+      {
+        "year": 16,
+        "name": "BONDAZ",
+        "jerseyNumber": "Nolan",
+        "position": 12,
+        "captain": "A"
+      },
+      {
+        "year": 14,
+        "name": "FONTAINE",
+        "jerseyNumber": "Samuel",
+        "position": 14,
+        "captain": "A"
+      },
+      {
+        "year": 14,
+        "name": "LILJEBLADH",
+        "jerseyNumber": "Leo",
+        "position": 18,
+        "captain": "D"
+      },
+      {
+        "year": 16,
+        "name": "JAUSSI",
+        "jerseyNumber": "Ylan",
+        "position": 19,
+        "captain": "A"
+      },
+      {
+        "year": 16,
+        "name": "BLANC",
+        "jerseyNumber": "Samuel",
+        "position": 21,
+        "captain": "A"
+      },
+      {
+        "year": 15,
+        "name": "FINETTI",
+        "jerseyNumber": "Mathias",
+        "position": 22,
+        "captain": "D"
+      },
+      {
+        "year": 16,
+        "name": "TINGUELY",
+        "jerseyNumber": "Stéphane",
+        "position": 23,
+        "captain": "A"
+      },
+      {
+        "year": 16,
+        "name": "GAILLET",
+        "jerseyNumber": "Quentin",
+        "position": 26,
+        "captain": "A"
+      },
+      {
+        "year": 15,
+        "name": "MAGGI",
+        "jerseyNumber": "Jérémy",
+        "position": 27,
+        "captain": "G"
+      },
+      {
+        "year": 15,
+        "name": "PLAZAOLA",
+        "jerseyNumber": "Luke",
+        "position": 28,
+        "captain": "A"
+      },
+      {
+        "year": 14,
+        "name": "CHARPENTIER",
+        "jerseyNumber": "Alexander",
+        "position": 32,
+        "captain": "G"
+      },
+      {
+        "year": "N°licence",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "n/a",
+        "name": "BLANC",
+        "jerseyNumber": "Olivier",
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "Officiels d'équipe :",
+        "name": "Officiels d'équipe :",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "N°licence",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": "Fonction",
+        "captain": "Fonction"
+      },
+      {
+        "year": "n/a",
+        "name": "TINGUELY",
+        "jerseyNumber": "Christian",
+        "position": "Coach Défense",
+        "captain": "Coach Défense"
+      },
+      {
+        "year": "n/a",
+        "name": "BONDAZ",
+        "jerseyNumber": "Sébastien",
+        "position": "Coach Attaque",
+        "captain": "Coach Attaque"
+      },
+      {
+        "year": "n/a",
+        "name": "METTLER",
+        "jerseyNumber": "Michael",
+        "position": "Assistant",
+        "captain": "Assistant"
+      },
+      {
+        "year": "Mode d'emploi",
+        "name": "Mode d'emploi",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "Année",
+        "name": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "jerseyNumber": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "position": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "captain": "Mettre les deux derniers chiffres de l'année de naissance du joueur"
+      },
+      {
+        "year": "N°",
+        "name": "Numéro de maillot dans l'ordre croissant",
+        "jerseyNumber": "Numéro de maillot dans l'ordre croissant",
+        "position": "Numéro de maillot dans l'ordre croissant",
+        "captain": "Numéro de maillot dans l'ordre croissant"
+      },
+      {
+        "year": "Pos.",
+        "name": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "jerseyNumber": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "position": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "captain": "Position sur la glace : G = gardien, D = défenseur, A = avant"
+      },
+      {
+        "year": "C.A.",
+        "name": "C = capitaine, A = assistant capitaine",
+        "jerseyNumber": "C = capitaine, A = assistant capitaine",
+        "position": "C = capitaine, A = assistant capitaine",
+        "captain": "C = capitaine, A = assistant capitaine"
+      },
+      {
+        "year": "Lignes",
+        "name": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "jerseyNumber": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "position": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "captain": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)"
+      },
+      {
+        "year": "Fonction",
+        "name": "Facultative",
+        "jerseyNumber": "Facultative",
+        "position": "Facultative",
+        "captain": "Facultative"
+      }
+    ],
+    "coaches": [
+      {
+        "license": "N°licence",
+        "name": "Nom et Prénom"
+      }
+    ],
+    "managers": [
+      {
+        "license": "N°licence",
+        "name": "Nom et Prénom",
+        "role": "Nom et Prénom"
+      },
+      {
+        "license": "n/a",
+        "name": "TINGUELY",
+        "role": "Christian"
+      },
+      {
+        "license": "n/a",
+        "name": "BONDAZ",
+        "role": "Sébastien"
+      },
+      {
+        "license": "n/a",
+        "name": "METTLER",
+        "role": "Michael"
+      }
+    ]
+  },
+  "Basel": {
+    "players": [
+      {
+        "year": "Equipe de :",
+        "name": "EHC Basel",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": null,
+        "name": "Année",
+        "jerseyNumber": "Nom et Prénom",
+        "position": "N°",
+        "captain": "Pos."
+      },
+      {
+        "year": 1,
+        "name": 2015,
+        "jerseyNumber": "Niklas Lesman",
+        "position": 1,
+        "captain": "G"
+      },
+      {
+        "year": 2,
+        "name": 2014,
+        "jerseyNumber": "Marlon Kara",
+        "position": 2,
+        "captain": "G"
+      },
+      {
+        "year": 3,
+        "name": 2015,
+        "jerseyNumber": "Cedric Seiler",
+        "position": 3,
+        "captain": "A"
+      },
+      {
+        "year": 4,
+        "name": 2014,
+        "jerseyNumber": "Maximilian-August Oberlin",
+        "position": 4,
+        "captain": "A"
+      },
+      {
+        "year": 5,
+        "name": 2014,
+        "jerseyNumber": "Teresa Schmieder",
+        "position": 5,
+        "captain": "D"
+      },
+      {
+        "year": 6,
+        "name": 2014,
+        "jerseyNumber": "Lillian Hartmann",
+        "position": 6,
+        "captain": "A"
+      },
+      {
+        "year": 7,
+        "name": 2014,
+        "jerseyNumber": "Max Wiggermann",
+        "position": 10,
+        "captain": "A"
+      },
+      {
+        "year": 8,
+        "name": 2015,
+        "jerseyNumber": "Matteo Franc",
+        "position": 11,
+        "captain": "A"
+      },
+      {
+        "year": 9,
+        "name": 2015,
+        "jerseyNumber": "Lennon Tang",
+        "position": 13,
+        "captain": "A"
+      },
+      {
+        "year": 10,
+        "name": 2014,
+        "jerseyNumber": "Max Lindhoff",
+        "position": 14,
+        "captain": "A"
+      },
+      {
+        "year": 11,
+        "name": 2014,
+        "jerseyNumber": "Leopold Scherg",
+        "position": 15,
+        "captain": "A"
+      },
+      {
+        "year": 12,
+        "name": 2014,
+        "jerseyNumber": "Tristan Methot",
+        "position": 16,
+        "captain": "D"
+      },
+      {
+        "year": 13,
+        "name": 2015,
+        "jerseyNumber": "Oskar Hayoz",
+        "position": 17,
+        "captain": "D"
+      },
+      {
+        "year": 14,
+        "name": 2014,
+        "jerseyNumber": "Vincent Mosimann",
+        "position": 18,
+        "captain": "D"
+      },
+      {
+        "year": 15,
+        "name": 2014,
+        "jerseyNumber": "Varia Monina",
+        "position": 23,
+        "captain": "D"
+      },
+      {
+        "year": 16,
+        "name": 2014,
+        "jerseyNumber": "Kuno Läubli",
+        "position": 24,
+        "captain": "A"
+      },
+      {
+        "year": 17,
+        "name": 2015,
+        "jerseyNumber": "River Salzger",
+        "position": 25,
+        "captain": "D"
+      },
+      {
+        "year": 18,
+        "name": 2014,
+        "jerseyNumber": "Noah Brian McKendry",
+        "position": 26,
+        "captain": "A"
+      },
+      {
+        "year": 19,
+        "name": 2015,
+        "jerseyNumber": "Maxim Fen",
+        "position": 27,
+        "captain": "A"
+      },
+      {
+        "year": 20,
+        "name": 2014,
+        "jerseyNumber": "Gian Scheel",
+        "position": 28,
+        "captain": "A"
+      },
+      {
+        "year": 21,
+        "name": 2015,
+        "jerseyNumber": "Sebastian Strigin",
+        "position": 29,
+        "captain": "D"
+      },
+      {
+        "year": 22,
+        "name": 2014,
+        "jerseyNumber": "Emile Schwöbel",
+        "position": 30,
+        "captain": "G"
+      },
+      {
+        "year": "N°licence",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": null,
+        "name": "Linh Hoessle",
+        "jerseyNumber": "Linh Hoessle",
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "Officiels d'équipe :",
+        "name": "Officiels d'équipe :",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "N°licence",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": "Fonction",
+        "captain": "Fonction"
+      },
+      {
+        "year": null,
+        "name": "Julien Methot",
+        "jerseyNumber": "Julien Methot",
+        "position": "Assist. Coach",
+        "captain": "Assist. Coach"
+      },
+      {
+        "year": null,
+        "name": "Matthias Mosimann",
+        "jerseyNumber": "Matthias Mosimann",
+        "position": "Assist. Coach",
+        "captain": "Assist. Coach"
+      },
+      {
+        "year": null,
+        "name": "Gregory Franc",
+        "jerseyNumber": "Gregory Franc",
+        "position": "Assist. Coach",
+        "captain": "Assist. Coach"
+      },
+      {
+        "year": "Mode d'emploi",
+        "name": "Mode d'emploi",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "Année",
+        "name": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "jerseyNumber": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "position": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "captain": "Mettre les deux derniers chiffres de l'année de naissance du joueur"
+      },
+      {
+        "year": "N°",
+        "name": "Numéro de maillot dans l'ordre croissant",
+        "jerseyNumber": "Numéro de maillot dans l'ordre croissant",
+        "position": "Numéro de maillot dans l'ordre croissant",
+        "captain": "Numéro de maillot dans l'ordre croissant"
+      },
+      {
+        "year": "Pos.",
+        "name": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "jerseyNumber": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "position": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "captain": "Position sur la glace : G = gardien, D = défenseur, A = avant"
+      },
+      {
+        "year": "C.A.",
+        "name": "C = capitaine, A = assistant capitaine",
+        "jerseyNumber": "C = capitaine, A = assistant capitaine",
+        "position": "C = capitaine, A = assistant capitaine",
+        "captain": "C = capitaine, A = assistant capitaine"
+      },
+      {
+        "year": "Lignes",
+        "name": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "jerseyNumber": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "position": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "captain": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)"
+      },
+      {
+        "year": "Fonction",
+        "name": "Facultative",
+        "jerseyNumber": "Facultative",
+        "position": "Facultative",
+        "captain": "Facultative"
+      }
+    ],
+    "coaches": [
+      {
+        "license": "N°licence",
+        "name": "Nom et Prénom"
+      }
+    ],
+    "managers": [
+      {
+        "license": "N°licence",
+        "name": "Nom et Prénom",
+        "role": "Nom et Prénom"
+      },
+      {
+        "license": null,
+        "name": "Julien Methot",
+        "role": "Julien Methot"
+      },
+      {
+        "license": null,
+        "name": "Matthias Mosimann",
+        "role": "Matthias Mosimann"
+      },
+      {
+        "license": null,
+        "name": "Gregory Franc",
+        "role": "Gregory Franc"
+      }
+    ]
+  },
+  "Bäretwil": {
+    "players": [
+      {
+        "year": "Equipe de : Bäretwil Grizzlys",
+        "name": "Equipe de : Bäretwil Grizzlys",
+        "jerseyNumber": "Equipe de : Bäretwil Grizzlys",
+        "position": "Equipe de : Bäretwil Grizzlys",
+        "captain": "Equipe de : Bäretwil Grizzlys"
+      },
+      {
+        "year": "Année",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": "N°",
+        "captain": "Pos."
+      },
+      {
+        "year": 2015,
+        "name": "Robby Schätti",
+        "jerseyNumber": "Robby Schätti",
+        "position": 5,
+        "captain": "A"
+      },
+      {
+        "year": 2015,
+        "name": "Niculin Ming ",
+        "jerseyNumber": "Niculin Ming ",
+        "position": 13,
+        "captain": "A"
+      },
+      {
+        "year": 2015,
+        "name": "Gian Appenzeller",
+        "jerseyNumber": "Gian Appenzeller",
+        "position": 18,
+        "captain": "D"
+      },
+      {
+        "year": 2014,
+        "name": "Nils Raschle ",
+        "jerseyNumber": "Nils Raschle ",
+        "position": 22,
+        "captain": "D"
+      },
+      {
+        "year": 2014,
+        "name": "Rafael Widmer ",
+        "jerseyNumber": "Rafael Widmer ",
+        "position": 23,
+        "captain": "A"
+      },
+      {
+        "year": 2015,
+        "name": "Finn Spichtig ",
+        "jerseyNumber": "Finn Spichtig ",
+        "position": 26,
+        "captain": "A"
+      },
+      {
+        "year": 2015,
+        "name": "Alex Schneider ",
+        "jerseyNumber": "Alex Schneider ",
+        "position": 27,
+        "captain": "D"
+      },
+      {
+        "year": 2014,
+        "name": "Alexander Janoska ",
+        "jerseyNumber": "Alexander Janoska ",
+        "position": 28,
+        "captain": "D"
+      },
+      {
+        "year": 2015,
+        "name": "Nelio Fäh ",
+        "jerseyNumber": "Nelio Fäh ",
+        "position": 29,
+        "captain": "A"
+      },
+      {
+        "year": 2014,
+        "name": "Luis Flurin Niemeyer ",
+        "jerseyNumber": "Luis Flurin Niemeyer ",
+        "position": 30,
+        "captain": "G"
+      },
+      {
+        "year": 2015,
+        "name": "Hannah Lyhs ",
+        "jerseyNumber": "Hannah Lyhs ",
+        "position": 31,
+        "captain": "G"
+      },
+      {
+        "year": 2015,
+        "name": "Alexander Widerski ",
+        "jerseyNumber": "Alexander Widerski ",
+        "position": 37,
+        "captain": "A"
+      },
+      {
+        "year": 2014,
+        "name": "Lian Mauri ",
+        "jerseyNumber": "Lian Mauri ",
+        "position": 40,
+        "captain": "D"
+      },
+      {
+        "year": 2014,
+        "name": "Joris Tobler",
+        "jerseyNumber": "Joris Tobler",
+        "position": 41,
+        "captain": "A"
+      },
+      {
+        "year": 2014,
+        "name": "Magnus Lyhs ",
+        "jerseyNumber": "Magnus Lyhs ",
+        "position": 44,
+        "captain": "A"
+      },
+      {
+        "year": 2015,
+        "name": "Timo Caratsch ",
+        "jerseyNumber": "Timo Caratsch ",
+        "position": 49,
+        "captain": "D"
+      },
+      {
+        "year": 2015,
+        "name": "Logan Schärer ",
+        "jerseyNumber": "Logan Schärer ",
+        "position": 87,
+        "captain": "A"
+      },
+      {
+        "year": "N°licence",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "n/a",
+        "name": "Schätti Michel ",
+        "jerseyNumber": "Schätti Michel ",
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "Officiels d'équipe :",
+        "name": "Officiels d'équipe :",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "N°licence",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": "Fonction",
+        "captain": "Fonction"
+      },
+      {
+        "year": "n/a",
+        "name": "Spichtig Marcel ",
+        "jerseyNumber": "Spichtig Marcel ",
+        "position": "Coach Attaque",
+        "captain": "Coach Attaque"
+      },
+      {
+        "year": "n/a",
+        "name": "Appenzeller Andi ",
+        "jerseyNumber": "Appenzeller Andi ",
+        "position": "Coach Défense",
+        "captain": "Coach Défense"
+      },
+      {
+        "year": "n/a",
+        "name": "Hirter Marc",
+        "jerseyNumber": "Hirter Marc",
+        "position": "Assistant",
+        "captain": "Assistant"
+      },
+      {
+        "year": "Mode d'emploi",
+        "name": "Mode d'emploi",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "Année",
+        "name": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "jerseyNumber": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "position": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "captain": "Mettre les deux derniers chiffres de l'année de naissance du joueur"
+      },
+      {
+        "year": "N°",
+        "name": "Numéro de maillot dans l'ordre croissant",
+        "jerseyNumber": "Numéro de maillot dans l'ordre croissant",
+        "position": "Numéro de maillot dans l'ordre croissant",
+        "captain": "Numéro de maillot dans l'ordre croissant"
+      },
+      {
+        "year": "Pos.",
+        "name": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "jerseyNumber": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "position": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "captain": "Position sur la glace : G = gardien, D = défenseur, A = avant"
+      },
+      {
+        "year": "C.A.",
+        "name": "C = capitaine, A = assistant capitaine",
+        "jerseyNumber": "C = capitaine, A = assistant capitaine",
+        "position": "C = capitaine, A = assistant capitaine",
+        "captain": "C = capitaine, A = assistant capitaine"
+      },
+      {
+        "year": "Lignes",
+        "name": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "jerseyNumber": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "position": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "captain": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)"
+      },
+      {
+        "year": "Fonction",
+        "name": "Facultative",
+        "jerseyNumber": "Facultative",
+        "position": "Facultative",
+        "captain": "Facultative"
+      }
+    ],
+    "coaches": [
+      {
+        "license": "N°licence",
+        "name": "Nom et Prénom"
+      }
+    ],
+    "managers": [
+      {
+        "license": "N°licence",
+        "name": "Nom et Prénom",
+        "role": "Nom et Prénom"
+      },
+      {
+        "license": "n/a",
+        "name": "Spichtig Marcel ",
+        "role": "Spichtig Marcel "
+      },
+      {
+        "license": "n/a",
+        "name": "Appenzeller Andi ",
+        "role": "Appenzeller Andi "
+      },
+      {
+        "license": "n/a",
+        "name": "Hirter Marc",
+        "role": "Hirter Marc"
+      }
+    ]
+  },
+  "Courbevoie": {
+    "players": [
+      {
+        "year": "Equipe de : courbevoie",
+        "name": "Equipe de : courbevoie",
+        "jerseyNumber": "Equipe de : courbevoie",
+        "position": "Equipe de : courbevoie",
+        "captain": "Equipe de : courbevoie"
+      },
+      {
+        "year": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "Année"
+            }
+          ]
+        },
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "Nom et Prénom"
+            }
+          ]
+        },
+        "jerseyNumber": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "N°"
+            }
+          ]
+        },
+        "position": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "Pos."
+            }
+          ]
+        },
+        "captain": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "C.A."
+            }
+          ]
+        }
+      },
+      {
+        "year": 14,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "MARTINEZ REYES Leonardo"
+            }
+          ]
+        },
+        "jerseyNumber": 4,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 14,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "CHAMORAND Arthur"
+            }
+          ]
+        },
+        "jerseyNumber": 7,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 14,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "MAURE Camil"
+            }
+          ]
+        },
+        "jerseyNumber": 11,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 14,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "LAFFITTE Evan"
+            }
+          ]
+        },
+        "jerseyNumber": 12,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 15,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "MAGNON Adrian"
+            }
+          ]
+        },
+        "jerseyNumber": 13,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 15,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "SIBIRIL Leopold"
+            }
+          ]
+        },
+        "jerseyNumber": 15,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 15,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "JONCOUR Harold"
+            }
+          ]
+        },
+        "jerseyNumber": 17,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 15,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "AUGER Roxane"
+            }
+          ]
+        },
+        "jerseyNumber": 18,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 14,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "DE GAULMYN Olivia"
+            }
+          ]
+        },
+        "jerseyNumber": 22,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 14,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "MAMEZ Basile"
+            }
+          ]
+        },
+        "jerseyNumber": 24,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 15,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "LALANNE EL HACHIMI Adam"
+            }
+          ]
+        },
+        "jerseyNumber": 25,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 15,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "ACKET Harry"
+            }
+          ]
+        },
+        "jerseyNumber": 29,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 15,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "GRUSON Clément"
+            }
+          ]
+        },
+        "jerseyNumber": 32,
+        "position": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "G"
+            }
+          ]
+        },
+        "captain": ""
+      },
+      {
+        "year": 14,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "LAVAUD Iskander"
+            }
+          ]
+        },
+        "jerseyNumber": 33,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "N°licence",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 232745,
+        "name": "LE CLECH Noé",
+        "jerseyNumber": "LE CLECH Noé",
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "Officiels d'équipe :",
+        "name": "Officiels d'équipe :",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "N°licence",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": "Fonction",
+        "captain": "Fonction"
+      },
+      {
+        "year": 267795,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "MAURE Frédéric"
+            }
+          ]
+        },
+        "jerseyNumber": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "MAURE Frédéric"
+            }
+          ]
+        },
+        "position": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "Dirigeant"
+            }
+          ]
+        },
+        "captain": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "Dirigeant"
+            }
+          ]
+        }
+      },
+      {
+        "year": "Mode d'emploi",
+        "name": "Mode d'emploi",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "Année",
+        "name": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "jerseyNumber": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "position": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "captain": "Mettre les deux derniers chiffres de l'année de naissance du joueur"
+      },
+      {
+        "year": "N°",
+        "name": "Numéro de maillot dans l'ordre croissant",
+        "jerseyNumber": "Numéro de maillot dans l'ordre croissant",
+        "position": "Numéro de maillot dans l'ordre croissant",
+        "captain": "Numéro de maillot dans l'ordre croissant"
+      },
+      {
+        "year": "Pos.",
+        "name": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "jerseyNumber": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "position": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "captain": "Position sur la glace : G = gardien, D = défenseur, A = avant"
+      },
+      {
+        "year": "C.A.",
+        "name": "C = capitaine, A = assistant capitaine",
+        "jerseyNumber": "C = capitaine, A = assistant capitaine",
+        "position": "C = capitaine, A = assistant capitaine",
+        "captain": "C = capitaine, A = assistant capitaine"
+      },
+      {
+        "year": "Lignes",
+        "name": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "jerseyNumber": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "position": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "captain": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)"
+      },
+      {
+        "year": "Fonction",
+        "name": "Facultative",
+        "jerseyNumber": "Facultative",
+        "position": "Facultative",
+        "captain": "Facultative"
+      }
+    ],
+    "coaches": [
+      {
+        "license": "N°licence",
+        "name": "Nom et Prénom"
+      }
+    ],
+    "managers": [
+      {
+        "license": "N°licence",
+        "name": "Nom et Prénom",
+        "role": "Nom et Prénom"
+      },
+      {
+        "license": 267795,
+        "name": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "MAURE Frédéric"
+            }
+          ]
+        },
+        "role": {
+          "richText": [
+            {
+              "font": {
+                "size": 9,
+                "name": "Arial MT",
+                "family": 2
+              },
+              "text": "MAURE Frédéric"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Evry-Viry": {
+    "players": [
+      {
+        "year": "2025-04-18T00:00:00.000Z",
+        "name": "STRASBOURG",
+        "jerseyNumber": "16H00",
+        "position": "F",
+        "captain": "excel."
+      },
+      {
+        "year": "Equipe de : Evry-Viry",
+        "name": "Equipe de : Evry-Viry",
+        "jerseyNumber": "Equipe de : Evry-Viry",
+        "position": "Equipe de : Evry-Viry",
+        "captain": "Equipe de : Evry-Viry"
+      },
+      {
+        "year": "Année",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": "N°",
+        "captain": "Pos."
+      },
+      {
+        "year": 2015,
+        "name": "FRESON MATHIEU",
+        "jerseyNumber": "FRESON MATHIEU",
+        "position": 1,
+        "captain": "GB"
+      },
+      {
+        "year": 2015,
+        "name": "RICHE TITOUAN",
+        "jerseyNumber": "RICHE TITOUAN",
+        "position": 3,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "OUVRARD STANILAS",
+        "jerseyNumber": "OUVRARD STANILAS",
+        "position": 4,
+        "captain": ""
+      },
+      {
+        "year": 2015,
+        "name": "LAHMER THOMAS",
+        "jerseyNumber": "LAHMER THOMAS",
+        "position": 5,
+        "captain": ""
+      },
+      {
+        "year": 2015,
+        "name": "ESTEFFE EVAN",
+        "jerseyNumber": "ESTEFFE EVAN",
+        "position": 6,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "HETZEL AKAKPOVI ELI",
+        "jerseyNumber": "HETZEL AKAKPOVI ELI",
+        "position": 7,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "CHARPENTIER  PAUL",
+        "jerseyNumber": "CHARPENTIER  PAUL",
+        "position": 9,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "ESNAULT LOU",
+        "jerseyNumber": "ESNAULT LOU",
+        "position": 10,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "GOGUILLOT VINCENT",
+        "jerseyNumber": "GOGUILLOT VINCENT",
+        "position": 11,
+        "captain": ""
+      },
+      {
+        "year": 2015,
+        "name": "OUAAZ EDEN ",
+        "jerseyNumber": "OUAAZ EDEN ",
+        "position": 13,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "ROUVELIN VICTOR ",
+        "jerseyNumber": "ROUVELIN VICTOR ",
+        "position": 14,
+        "captain": ""
+      },
+      {
+        "year": 2015,
+        "name": "VINOT SUAREZ LOPEZ MATHIAS",
+        "jerseyNumber": "VINOT SUAREZ LOPEZ MATHIAS",
+        "position": 15,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "HERASIMAU DAVID",
+        "jerseyNumber": "HERASIMAU DAVID",
+        "position": 16,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "DE OLIVEIRA JOANA ",
+        "jerseyNumber": "DE OLIVEIRA JOANA ",
+        "position": 18,
+        "captain": ""
+      },
+      {
+        "year": 2016,
+        "name": "TARNAUD NOAH",
+        "jerseyNumber": "TARNAUD NOAH",
+        "position": 20,
+        "captain": ""
+      },
+      {
+        "year": 2014,
+        "name": "BURAGA DANIEL",
+        "jerseyNumber": "BURAGA DANIEL",
+        "position": 21,
+        "captain": ""
+      },
+      {
+        "year": "N°licence",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 104481,
+        "name": "PFLIEGER Yann",
+        "jerseyNumber": "PFLIEGER Yann",
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "Officiels d'équipe :",
+        "name": "Officiels d'équipe :",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "N°licence",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": "Fonction",
+        "captain": "Fonction"
+      },
+      {
+        "year": 283899,
+        "name": "OUAAZ Zehor",
+        "jerseyNumber": "OUAAZ Zehor",
+        "position": "RE",
+        "captain": "RE"
+      },
+      {
+        "year": 279321,
+        "name": "MOLIN Guillemette",
+        "jerseyNumber": "MOLIN Guillemette",
+        "position": "RE",
+        "captain": "RE"
+      },
+      {
+        "year": 290173,
+        "name": "CHARPENTIER Laetitia",
+        "jerseyNumber": "CHARPENTIER Laetitia",
+        "position": "RE",
+        "captain": "RE"
+      },
+      {
+        "year": "Mode d'emploi",
+        "name": "Mode d'emploi",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "Année",
+        "name": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "jerseyNumber": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "position": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "captain": "Mettre les deux derniers chiffres de l'année de naissance du joueur"
+      },
+      {
+        "year": "N°",
+        "name": "Numéro de maillot dans l'ordre croissant",
+        "jerseyNumber": "Numéro de maillot dans l'ordre croissant",
+        "position": "Numéro de maillot dans l'ordre croissant",
+        "captain": "Numéro de maillot dans l'ordre croissant"
+      },
+      {
+        "year": "Pos.",
+        "name": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "jerseyNumber": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "position": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "captain": "Position sur la glace : G = gardien, D = défenseur, A = avant"
+      },
+      {
+        "year": "C.A.",
+        "name": "C = capitaine, A = assistant capitaine",
+        "jerseyNumber": "C = capitaine, A = assistant capitaine",
+        "position": "C = capitaine, A = assistant capitaine",
+        "captain": "C = capitaine, A = assistant capitaine"
+      },
+      {
+        "year": "Lignes",
+        "name": "Numéro du joueur sur la ligne où il évolue",
+        "jerseyNumber": "Numéro du joueur sur la ligne où il évolue",
+        "position": "Numéro du joueur sur la ligne où il évolue",
+        "captain": "Numéro du joueur sur la ligne où il évolue"
+      },
+      {
+        "year": "Fonction",
+        "name": "Facultative",
+        "jerseyNumber": "Facultative",
+        "position": "Facultative",
+        "captain": "Facultative"
+      },
+      {
+        "year": "A remettre 60 minutes (90' L.M., D1) avant l'heure du match au secrétaire de match avec les licences.",
+        "name": "A remettre 60 minutes (90' L.M., D1) avant l'heure du match au secrétaire de match avec les licences.",
+        "jerseyNumber": "A remettre 60 minutes (90' L.M., D1) avant l'heure du match au secrétaire de match avec les licences.",
+        "position": "A remettre 60 minutes (90' L.M., D1) avant l'heure du match au secrétaire de match avec les licences.",
+        "captain": "A remettre 60 minutes (90' L.M., D1) avant l'heure du match au secrétaire de match avec les licences."
+      },
+      {
+        "year": "Les rencontres sont à suivre en direct sur internet :         www.hockeyfrance.com",
+        "name": "Les rencontres sont à suivre en direct sur internet :         www.hockeyfrance.com",
+        "jerseyNumber": "Les rencontres sont à suivre en direct sur internet :         www.hockeyfrance.com",
+        "position": "Les rencontres sont à suivre en direct sur internet :         www.hockeyfrance.com",
+        "captain": "Les rencontres sont à suivre en direct sur internet :         www.hockeyfrance.com"
+      },
+      {
+        "year": "FFHG 33 avenue de la plaine des sports - 95800 CERGY -",
+        "name": "FFHG 33 avenue de la plaine des sports - 95800 CERGY -",
+        "jerseyNumber": "FFHG 33 avenue de la plaine des sports - 95800 CERGY -",
+        "position": "FFHG 33 avenue de la plaine des sports - 95800 CERGY -",
+        "captain": "FFHG 33 avenue de la plaine des sports - 95800 CERGY -"
+      }
+    ],
+    "coaches": [
+      {
+        "license": "N°licence",
+        "name": "Nom et Prénom"
+      }
+    ],
+    "managers": [
+      {
+        "license": "N°licence",
+        "name": "Nom et Prénom",
+        "role": "Nom et Prénom"
+      },
+      {
+        "license": 283899,
+        "name": "OUAAZ Zehor",
+        "role": "OUAAZ Zehor"
+      },
+      {
+        "license": 279321,
+        "name": "MOLIN Guillemette",
+        "role": "MOLIN Guillemette"
+      },
+      {
+        "license": 290173,
+        "name": "CHARPENTIER Laetitia",
+        "role": "CHARPENTIER Laetitia"
+      }
+    ]
+  },
+  "La Chaux de fond": {
+    "players": [
+      {
+        "year": "Equipe de : La Chaux de Fond",
+        "name": "Equipe de : La Chaux de Fond",
+        "jerseyNumber": "Equipe de : La Chaux de Fond",
+        "position": "Equipe de : La Chaux de Fond",
+        "captain": "Equipe de : La Chaux de Fond"
+      },
+      {
+        "year": "Année",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": "N°",
+        "captain": "Pos."
+      },
+      {
+        "year": 2015,
+        "name": "Margueron Ilan",
+        "jerseyNumber": "Margueron Ilan",
+        "position": 1,
+        "captain": "G"
+      },
+      {
+        "year": 2014,
+        "name": "Gaillard Joey",
+        "jerseyNumber": "Gaillard Joey",
+        "position": 30,
+        "captain": "G"
+      },
+      {
+        "year": 2014,
+        "name": "Porret Sören",
+        "jerseyNumber": "Porret Sören",
+        "position": 31,
+        "captain": "G"
+      },
+      {
+        "year": 2015,
+        "name": "Benoit Milan",
+        "jerseyNumber": "Benoit Milan",
+        "position": 2,
+        "captain": "A"
+      },
+      {
+        "year": 2014,
+        "name": "Calame Lonan",
+        "jerseyNumber": "Calame Lonan",
+        "position": 3,
+        "captain": "D"
+      },
+      {
+        "year": 2015,
+        "name": "Darbre Alexis",
+        "jerseyNumber": "Darbre Alexis",
+        "position": 4,
+        "captain": "A"
+      },
+      {
+        "year": 2015,
+        "name": "Dubois Charlie",
+        "jerseyNumber": "Dubois Charlie",
+        "position": 5,
+        "captain": "D"
+      },
+      {
+        "year": 2014,
+        "name": "Favre Aaron",
+        "jerseyNumber": "Favre Aaron",
+        "position": 6,
+        "captain": "D"
+      },
+      {
+        "year": 2015,
+        "name": "Zorn Milan",
+        "jerseyNumber": "Zorn Milan",
+        "position": 7,
+        "captain": "A"
+      },
+      {
+        "year": 2015,
+        "name": "Marclay Jake",
+        "jerseyNumber": "Marclay Jake",
+        "position": 8,
+        "captain": "A"
+      },
+      {
+        "year": 2014,
+        "name": "Meijer Matias",
+        "jerseyNumber": "Meijer Matias",
+        "position": 9,
+        "captain": "A"
+      },
+      {
+        "year": 2014,
+        "name": "Meyer Florent",
+        "jerseyNumber": "Meyer Florent",
+        "position": 10,
+        "captain": "D"
+      },
+      {
+        "year": 2014,
+        "name": "Oes Benjamin",
+        "jerseyNumber": "Oes Benjamin",
+        "position": 11,
+        "captain": "D"
+      },
+      {
+        "year": 2014,
+        "name": "Pedurthe Lauga Barthélémy",
+        "jerseyNumber": "Pedurthe Lauga Barthélémy",
+        "position": 12,
+        "captain": "A"
+      },
+      {
+        "year": 2014,
+        "name": "Tavares Leal Isabel",
+        "jerseyNumber": "Tavares Leal Isabel",
+        "position": 13,
+        "captain": "D"
+      },
+      {
+        "year": 2015,
+        "name": "Widmer Jules",
+        "jerseyNumber": "Widmer Jules",
+        "position": 14,
+        "captain": "A"
+      },
+      {
+        "year": 2015,
+        "name": "Grünig Alexandre",
+        "jerseyNumber": "Grünig Alexandre",
+        "position": 15,
+        "captain": "A"
+      },
+      {
+        "year": "N°licence",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": 206126,
+        "name": "Magnenat Mathieu",
+        "jerseyNumber": "Magnenat Mathieu",
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "Officiels d'équipe :",
+        "name": "Officiels d'équipe :",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "N°licence",
+        "name": "Nom et Prénom",
+        "jerseyNumber": "Nom et Prénom",
+        "position": "Fonction",
+        "captain": "Fonction"
+      },
+      {
+        "year": null,
+        "name": "Dubois Lionnel",
+        "jerseyNumber": "Dubois Lionnel",
+        "position": "Assistant",
+        "captain": "Assistant"
+      },
+      {
+        "year": null,
+        "name": "Marclay Simon",
+        "jerseyNumber": "Marclay Simon",
+        "position": "Assistant",
+        "captain": "Assistant"
+      },
+      {
+        "year": null,
+        "name": "Zorn Cédric",
+        "jerseyNumber": "Zorn Cédric",
+        "position": "Assistant",
+        "captain": "Assistant"
+      },
+      {
+        "year": null,
+        "name": "Grünig Mark",
+        "jerseyNumber": "Grünig Mark",
+        "position": "Assistant",
+        "captain": "Assistant"
+      },
+      {
+        "year": null,
+        "name": "Porret Michael",
+        "jerseyNumber": "Porret Michael",
+        "position": "Assistant",
+        "captain": "Assistant"
+      },
+      {
+        "year": "Mode d'emploi",
+        "name": "Mode d'emploi",
+        "jerseyNumber": null,
+        "position": null,
+        "captain": ""
+      },
+      {
+        "year": "Année",
+        "name": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "jerseyNumber": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "position": "Mettre les deux derniers chiffres de l'année de naissance du joueur",
+        "captain": "Mettre les deux derniers chiffres de l'année de naissance du joueur"
+      },
+      {
+        "year": "N°",
+        "name": "Numéro de maillot dans l'ordre croissant",
+        "jerseyNumber": "Numéro de maillot dans l'ordre croissant",
+        "position": "Numéro de maillot dans l'ordre croissant",
+        "captain": "Numéro de maillot dans l'ordre croissant"
+      },
+      {
+        "year": "Pos.",
+        "name": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "jerseyNumber": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "position": "Position sur la glace : G = gardien, D = défenseur, A = avant",
+        "captain": "Position sur la glace : G = gardien, D = défenseur, A = avant"
+      },
+      {
+        "year": "C.A.",
+        "name": "C = capitaine, A = assistant capitaine",
+        "jerseyNumber": "C = capitaine, A = assistant capitaine",
+        "position": "C = capitaine, A = assistant capitaine",
+        "captain": "C = capitaine, A = assistant capitaine"
+      },
+      {
+        "year": "Lignes",
+        "name": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "jerseyNumber": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "position": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)",
+        "captain": "Numéros des joueurs sur les lignes où ils évoluent (facultatif)"
+      },
+      {
+        "year": "Fonction",
+        "name": "Facultative",
+        "jerseyNumber": "Facultative",
+        "position": "Facultative",
+        "captain": "Facultative"
+      }
+    ],
+    "coaches": [
+      {
+        "license": "N°licence",
+        "name": "Nom et Prénom"
+      }
+    ],
+    "managers": [
+      {
+        "license": "N°licence",
+        "name": "Nom et Prénom",
+        "role": "Nom et Prénom"
+      },
+      {
+        "license": null,
+        "name": "Dubois Lionnel",
+        "role": "Dubois Lionnel"
+      },
+      {
+        "license": null,
+        "name": "Marclay Simon",
+        "role": "Marclay Simon"
+      },
+      {
+        "license": null,
+        "name": "Zorn Cédric",
+        "role": "Zorn Cédric"
+      },
+      {
+        "license": null,
+        "name": "Grünig Mark",
+        "role": "Grünig Mark"
+      },
+      {
+        "license": null,
+        "name": "Porret Michael",
+        "role": "Porret Michael"
+      }
+    ]
+  },
+  "Strasbourg 1": {
+    "players": [],
+    "coaches": [],
+    "managers": []
+  },
+  "Strasbourg 2": {
+    "players": [],
+    "coaches": [],
+    "managers": []
+  },
+  "Joker": {
+    "players": [],
+    "coaches": [],
+    "managers": []
+  },
+  "Avignon": {
+    "players": [],
+    "coaches": [],
+    "managers": []
+  }
+}

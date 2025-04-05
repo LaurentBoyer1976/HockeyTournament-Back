@@ -90,7 +90,7 @@ const filePath = 'c:/Users/l-boy/OneDrive/Documents/Hockey U11/Administratif Hoc
         // Ajouter les joueurs dans Players.json
         (data.players || []).forEach((player) => {
             console.log(`Traitement du joueur : ${JSON.stringify(player)}`); // Log pour vérifier les données du joueur
-            const nameParts = player.name ? player.name.split(' ') : [];
+            const nameParts = typeof player.name === 'string' ? player.name.split(' ') : [];
             const newPlayer = {
                 id: playersData.players.length + 1,
                 firstName: nameParts[0] || '', // Extraction du prénom
@@ -129,4 +129,7 @@ const filePath = 'c:/Users/l-boy/OneDrive/Documents/Hockey U11/Administratif Hoc
     });
 })();
 
-module.exports = convertExcelToJson;
+module.exports = function convertExcelToJson() {
+    // Implémentez la logique ici
+    console.log('convertExcelToJson appelé');
+};

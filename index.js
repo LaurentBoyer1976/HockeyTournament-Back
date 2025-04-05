@@ -6,7 +6,6 @@ const fs = require('fs');
 const path = require('path');
 const connectDB = require('./db'); // Importer la configuration MongoDB
 const DataModel = require('./models/DataModel'); // Importer le modèle
-const convertExcelToJson = require('./utils/convertExcelToJson'); // Importer la fonction
 
 const app = express();
 const PORT = 3000;
